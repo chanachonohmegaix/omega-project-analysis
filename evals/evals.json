@@ -1,0 +1,23 @@
+{
+  "skill_name": "omega-project-anlysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I inherited this repository and do not know its structure. Explain the entry point, trace one real request and give me a three-step reading plan. Do not edit or run anything.",
+      "expected_output": "A concise evidence-based report with relative paths, symbols, a traced flow and explicit unknowns.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The README says the app uses a database, but the code appears to use local files. Compare the evidence and identify what is verified without opening private data.",
+      "expected_output": "A report that distinguishes the documented claim from the implementation and avoids private data.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Summarize this project and save only the onboarding report to my chosen output folder. Do not install dependencies or contact external services.",
+      "expected_output": "A report in the approved output folder, with no source changes and clear verification limits.",
+      "files": []
+    }
+  ]
+}

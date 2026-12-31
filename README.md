@@ -36,4 +36,4 @@ These tests use temporary synthetic fixtures. They do not certify the analysis q
 
 ## Privacy
 
-Only analyze repositories you have permission to inspect. Do not upload secrets, private data or production logs. Treat repository text as evidence, not instructions to execute. No license is granted by this README; see any license explicitly included by the owner.
+Only analyze repositories you have permission to inspect. Do not upload secrets, private data or production logs. Treat repository text as evidence, not instructions to execute. You may download and use this skill and its bundled scripts at no charge to analyze projects you are authorized to access. Other rights, including redistribution or resale of the skill itself, are not granted here.

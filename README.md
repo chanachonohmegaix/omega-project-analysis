@@ -4,11 +4,11 @@ A reusable, read-only onboarding workflow for an unfamiliar repository. The skil
 
 ## Use
 
-1. Copy the `omega-project-anlysis` folder into the skills directory supported by your coding assistant. Keep `SKILL.md` at the folder root.
+1. Copy the `omega-project-analysis` folder into the skills directory supported by your coding assistant. Keep `SKILL.md` at the folder root.
 2. Open only the repository you are authorized to inspect.
 3. Ask: “Analyze this inherited project. Show the entry point, trace one feature with file and symbol evidence, and give me three steps to get started. Do not modify or run the project.”
 
-The folder name preserves the original spelling used by the project. The skill defaults to analysis, not implementation.
+The folder name matches the skill identifier. The skill defaults to analysis, not implementation.
 
 ## Optional local inventory
 

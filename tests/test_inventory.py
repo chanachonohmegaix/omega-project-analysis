@@ -37,6 +37,14 @@ class InventoryTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 module.inventory(root / "missing")
 
+    def test_launchers_and_extensionless_entry_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ["Start.command", "README", "Makefile", "Dockerfile", "run.sh"]:
+                (root / name).write_text("")
+            self.assertEqual(module.inventory(root)["files"],
+                             ["Dockerfile", "Makefile", "README", "run.sh", "Start.command"])
+
     def test_depth_is_bounded(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

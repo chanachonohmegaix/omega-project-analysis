@@ -13,10 +13,12 @@ SKIP_DIRS = {
 }
 EXTENSIONS = {".md", ".rst", ".txt", ".py", ".js", ".mjs", ".cjs", ".ts",
               ".tsx", ".jsx", ".swift", ".go", ".rs", ".java", ".kt",
+              ".command", ".sh", ".zsh", ".bash", ".ps1", ".bat",
               ".cs", ".rb", ".php", ".html", ".css", ".sql", ".toml",
               ".yaml", ".yml"}
 MANIFESTS = {"package.json", "pyproject.toml", "cargo.toml", "go.mod",
-             "package.swift", "pom.xml", "gemfile", "composer.json"}
+             "package.swift", "pom.xml", "gemfile", "composer.json",
+             "readme", "makefile", "dockerfile", "justfile"}
 SENSITIVE = re.compile(r"(^|[._-])(secret|secrets|credential|credentials|password|passwd|token|tokens|private|apikey|api-key|keystore)([._-]|$)", re.I)
 
 def inventory(root: Path, max_depth: int = 5, max_files: int = 300) -> dict:

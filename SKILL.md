@@ -1,11 +1,11 @@
 ---
-name: omega-project-anlysis
+name: omega-project-analysis
 description: Analyze an unfamiliar or inherited software project without changing it. Use when asked to reverse-engineer a repository, understand its architecture or existing specifications, trace a feature end to end, or prepare a developer onboarding report. Distinguish verified behavior from assumptions and proposed work.
 ---
 
 # Omega Project Analysis
 
-Help a new developer understand an existing project. Derive the report from the files actually available, not an assumed architecture. The historical folder name is `omega-project-anlysis`; keep it unchanged for compatibility.
+Help a new developer understand an existing project. Derive the report from the files actually available, not an assumed architecture. Keep the folder name `omega-project-analysis` aligned with the skill identifier.
 
 ## Establish the scope
 
@@ -16,7 +16,7 @@ Help a new developer understand an existing project. Derive the report from the 
 
 ## Inspect in a useful order
 
-1. Read the relevant README, project manifest and repository guidance. Identify the stack, entry points, available scripts and documented run instructions. Mark missing or contradictory documentation.
+1. Read the relevant README, project manifest and repository guidance. Identify the stack, entry points, available scripts and documented run instructions. If there is no package manifest, look for launchers such as `Start.command`, shell scripts, Makefiles or platform-specific entry points. Mark missing or contradictory documentation.
 2. Inspect the smallest relevant source paths. Map the UI or CLI entry point, request or event handling, business logic, persistence and external integrations. Follow at least one concrete path and name the actual functions and relative files.
 3. Compare requirements, specs and tests with the implementation. Classify each important statement as **verified in source**, **verified by a test**, **documented only**, or **inferred/unknown**. Cite relative paths and line numbers where practical.
 4. Review boundaries, error handling, configuration and data flow. Report risks as observations or hypotheses; do not call them confirmed bugs without evidence.
